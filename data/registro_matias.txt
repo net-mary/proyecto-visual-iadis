@@ -1,0 +1,115 @@
+-------------------------------------
+Fecha: 2025-08-17 17:27:13
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Prompt generado: Un niño siente tristeza. El padre dice que la causa fue 'no le di lo que queria'. Dame 3 recomendaciones con ayudas visuales para ayudarlo a manejar la frustración y la tristeza.
+Guía generada por IA: No se pudo generar la guía. Por favor, revisa tu conexión a internet o tu API Key.
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-17 17:30:45
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Prompt generado: Un niño siente tristeza. El padre dice que la causa fue 'no le di lo que queria'. Dame 3 recomendaciones con ayudas visuales para ayudarlo a manejar la frustración y la tristeza.
+Guía generada por IA: No se pudo generar la guía. Por favor, revisa tu conexión a internet o tu API Key.
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-17 17:33:04
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Prompt generado: Un niño siente tristeza. El padre dice que la causa fue 'no le di lo que queria'. Dame 3 recomendaciones con ayudas visuales para ayudarlo a manejar la frustración y la tristeza.
+Guía generada por IA: No se pudo generar la guía. Por favor, revisa tu conexión a internet o tu API Key.
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 17:41:28
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 403 Client Error: Forbidden for url: https://us-central1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-central1/publishers/google/models/gemini-1.5-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 17:58:15
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 404 Client Error: Not Found for url: https://us-central1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-central1/publishers/google/models/gemini-1.5-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 17:59:52
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 404 Client Error: Not Found for url: https://us-central1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-central1/publishers/google/models/gemini-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 18:02:00
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 404 Client Error: Not Found for url: https://us-east1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-east1/publishers/google/models/gemini-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 18:07:25
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 404 Client Error: Not Found for url: https://us-east1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-east1/publishers/google/models/gemini-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 18:08:42
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: Your default credentials were not found. To set up Application Default Credentials, see https://cloud.google.com/docs/authentication/external/set-up-adc for more information.
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 19:27:24
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error al conectar con la IA: 404 Client Error: Not Found for url: https://us-central1-aiplatform.googleapis.com/v1/projects/composite-cable-469417-m8/locations/us-central1/publishers/google/models/gemini-pro:generateContent
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 21:32:15
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error 404: Verifica que tu API key sea correcta y esté habilitada para la API de Gemini.
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 21:35:09
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error HTTP 503: 503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyBpOndM4E09Uyne5SjSlBTuGCWmqK-MoDI
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-18 21:38:27
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error HTTP 429: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=AIzaSyBpOndM4E09Uyne5SjSlBTuGCWmqK-MoDI
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-19 09:30:29
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Error HTTP 429: 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=AIzaSyBpOndM4E09Uyne5SjSlBTuGCWmqK-MoDI
+-------------------------------------
+
+-------------------------------------
+Fecha: 2025-08-19 09:35:03
+Emoción: Triste
+Respuesta del padre: no le di lo que queria
+Guía generada por IA: Aquí hay 3 recomendaciones con ayudas visuales para ayudar a un niño a manejar la frustración y la tristeza causadas por no obtener lo que quería, junto con ejemplos de cómo implementarlas visualmente:
+
+
+**1. La "Botella de Calma Emocional":**
+
+* **Concepto:** Crear una botella transparente parcialmente llena con agua, purpurina, brillantina, y posiblemente un poco de pegamento para que la purpurina caiga más lentamente.  Al agitar la botella y observar cómo la purpurina se asienta lentamente, el niño puede asociar este proceso con la calma de sus propias emociones.
+
+* **Ayuda Visual:** Una botella de plástico transparente (una botella de agua reciclada funciona bien), agua
+-------------------------------------
+
