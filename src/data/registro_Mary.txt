@@ -1,0 +1,24 @@
+-------------------------------------
+Fecha: 2025-08-20 22:19:41
+Emoción dominante: Feliz
+Contexto del cuidador: queria estar en la pileta cuando no se podia
+Detalles del Análisis:
+  - Total frames: 382
+  - Frames procesados: 26
+  - Frames con rostro: 26
+  - Frames con emocion detectada: 66
+  - Rostros detectados total: 66
+  - Confianza promedio: 0.90
+  - Emociones por minuto: []
+  - Calidad deteccion: []
+  - Fps: 30
+  - Duracion segundos: 12.73
+  - Emocion dominante conteo: 20
+Guía generada por IA:
+Basándonos en el contexto (deseo frustrado de estar en la pileta, pero alegría presente), y considerando la información técnica (alta confianza en la detección de felicidad), aquí hay 3 recomendaciones específicas para fomentar la alegría en niños autistas usando terapias sensoriales y refuerzo positivo:
+
+1. **"Piscina sensorial" casera y reforzamiento visual:**  Crear una experiencia sensorial similar a la piscina, pero en un entorno controlado y predecible.  Esto podría incluir: una tina con agua tibia y juguetes flotantes (textura y flotabilidad),  bolas de diferentes texturas (tacto),  música relajante (auditivo), y luces subacuáticas (visual).  Antes de la actividad, se le muestra al niño un tablero visual con imágenes de la secuencia de eventos (llenar la tina, agregar juguetes, tiempo de juego, secado).  Durante la actividad, se refuerza positivamente cada paso completado con elogios verbales ("¡Qué bien lo estás haciendo!", "¡Mira qué bonito brilla el juguete!") y/o un sistema de recompensas visual (pegatinas en un gráfico, fichas que canjean por un premio favorito).  La duración de la actividad debe ser breve y acorde a la tolerancia del niño, finalizando antes de que se presente sobreestimulación.
+
+2. **Terapia de presión profunda personalizada y refuerzo contingente:** La presión profunda puede ser muy calmante para niños autistas.  Se puede implementar a través de abraz
+-------------------------------------
+
